@@ -1,0 +1,216 @@
+!DOCTYPE html
+html lang=en
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1
+  titleDeepak Bhumra  Business Analysttitle
+  meta name=description content=Business Analyst at Dell Technologies with 14 years of experience in technical support, sales and data analytics.
+  meta property=ogtitle content=Deepak Bhumra  Business Analyst
+  meta property=ogdescription content=Power BI · SQL · Python · Tableau · Power Automate
+  link href=httpsfonts.googleapis.comcss2family=Interwght@400;600;800&display=swap rel=stylesheet
+  style
+     ===== Colour palette (approximation, edit to match outskill.com exactly) ===== 
+    root{
+      --bg#0B0B14;           page background 
+      --surface#15151F;      cards 
+      --border#26263A;
+      --primary#7C5CFF;      violet 
+      --accent#FF5CA8;       pink 
+      --text#F5F5FA;
+      --muted#A3A3B8;
+      --gradientlinear-gradient(90deg,var(--primary),var(--accent));
+    }
+    {box-sizingborder-box;margin0;padding0}
+    html{scroll-behaviorsmooth}
+    body{font-family'Inter',sans-serif;backgroundvar(--bg);colorvar(--text);line-height1.65}
+    a{colorinherit;text-decorationnone}
+    .container{max-width1000px;margin0 auto;padding0 1.25rem}
+
+     Nav 
+    nav{positionsticky;top0;backgroundrgba(11,11,20,.85);backdrop-filterblur(10px);border-bottom1px solid var(--border);z-index10}
+    nav .container{displayflex;justify-contentspace-between;align-itemscenter;height60px}
+    .logo{font-weight800;backgroundvar(--gradient);-webkit-background-cliptext;background-cliptext;colortransparent}
+    nav ul{displayflex;gap1.5rem;list-stylenone;font-size.9rem;colorvar(--muted)}
+    nav ul ahover{colorvar(--text)}
+
+     Hero 
+    .hero{padding6rem 0 4rem;text-aligncenter}
+    .badge{displayinline-block;border1px solid var(--border);border-radius999px;padding.35rem 1rem;font-size.85rem;colorvar(--muted);margin-bottom1.5rem}
+    .hero h1{font-sizeclamp(2.4rem,6vw,4rem);font-weight800;line-height1.1}
+    .hero h1 span{backgroundvar(--gradient);-webkit-background-cliptext;background-cliptext;colortransparent}
+    .hero p{colorvar(--muted);max-width640px;margin1.25rem auto 2rem}
+    .btns{displayflex;gap1rem;justify-contentcenter;flex-wrapwrap}
+    .btn{padding.8rem 1.6rem;border-radius999px;font-weight600}
+    .btn-primary{backgroundvar(--gradient);color#fff}
+    .btn-outline{border1px solid var(--border)}
+    .btnhover{opacity.85}
+
+     Sections 
+    section{padding3.5rem 0}
+    h2{font-size1.8rem;margin-bottom1.75rem}
+    h2after{content;displayblock;width60px;height4px;border-radius2px;backgroundvar(--gradient);margin-top.5rem}
+    .card{backgroundvar(--surface);border1px solid var(--border);border-radius16px;padding1.5rem;margin-bottom1.25rem}
+    .card h3{font-size1.1rem}
+    .meta{colorvar(--muted);font-size.9rem;margin.25rem 0 .9rem}
+    .card ul{padding-left1.2rem;color#D6D6E3}
+    .card li{margin-bottom.4rem}
+    .grid{displaygrid;grid-template-columnsrepeat(auto-fit,minmax(280px,1fr));gap1.25rem}
+    .tags{displayflex;flex-wrapwrap;gap.5rem;margin-top.75rem}
+    .tag{backgroundrgba(124,92,255,.12);border1px solid rgba(124,92,255,.35);color#CFC4FF;padding.3rem .75rem;border-radius999px;font-size.82rem}
+    .stats{displaygrid;grid-template-columnsrepeat(auto-fit,minmax(160px,1fr));gap1rem;margin-top3rem}
+    .stat strong{displayblock;font-size2rem;backgroundvar(--gradient);-webkit-background-cliptext;background-cliptext;colortransparent}
+    .stat span{colorvar(--muted);font-size.9rem}
+
+    footer{border-top1px solid var(--border);text-aligncenter;padding2rem 0;colorvar(--muted);font-size.85rem}
+    @media(max-width640px){nav ul{displaynone}}
+  style
+head
+body
+
+nav
+  div class=container
+    a href=# class=logoDeepak Bhumraa
+    ul
+      lia href=#aboutAboutali
+      lia href=#experienceExperienceali
+      lia href=#skillsSkillsali
+      lia href=#educationEducationali
+      lia href=#contactContactali
+    ul
+  div
+nav
+
+header class=hero container
+  span class=badge📍 New Delhi, Indiaspan
+  h1Hi, I'm Deepak.brspanBusiness Analystspanh1
+  pTurning complex data into actionable business insights with Power BI, SQL, Python, Tableau and Power Automate.p
+  div class=btns
+    a class=btn btn-primary href=mailtoDeepak.bhumra@dell.comGet in toucha
+    a class=btn btn-outline href=httpslinkedin.cominer-deepak-bhumra target=_blank rel=noopenerLinkedIna
+  div
+  div class=stats
+    div class=statstrong14+strongspanYears of experiencespandiv
+    div class=statstrongPL-300strongspanMicrosoft Certifiedspandiv
+    div class=statstrongUT AustinstrongspanPGP Data Sciencespandiv
+  div
+header
+
+main class=container
+
+  section id=about
+    h2Professional Summaryh2
+    div class=card
+      pBusiness Analyst at Dell Technologies with 14 years of experience across technical support, sales, and data analytics. Skilled in Power BI, SQL, Python, Tableau, and Power Automate, with a track record of building automated dashboards, tracking KPIs and revenue trends, and turning complex data into actionable business insights. Strong collaborator who presents findings to international stakeholders, improves processes through automation, and brings deep customer-facing and troubleshooting experience. Holds the Microsoft PL-300 (Power BI Data Analyst) certification and a Post Graduate Program in Data Science &amp; Business Analytics (UT Austin, Great Learning).p
+    div
+  section
+
+  section id=experience
+    h2Professional Experienceh2
+
+    div class=card
+      h3Business Analysth3
+      p class=metaDell Technologies · Gurugram, India · Mar 2025 – Presentp
+      ul
+        liDevelop and automate Power BI dashboards and reporting solutions for business stakeholdersli
+        liUse SQL for data extraction, transformation, and analysis to turn complex data into meaningful business insightsli
+        liMonitor business performance, analyze revenue trends, and support KPI tracking and data-driven decision-makingli
+        liEnsure data quality, validation, and reliability across multiple data sourcesli
+        liImprove business processes and reduce manual workloads through automationli
+        liCollaborate with international teams and present insights to business stakeholdersli
+        liShare knowledge and support onboarding of new team membersli
+      ul
+    div
+
+    div class=card
+      h3Technical Support Engineer Ih3
+      p class=metaDell Technologies · Gurugram, India · Apr 2024 – Mar 2025p
+      ul
+        liDelivered end-to-end technical support for consumers, resolving complex hardware and software issuesli
+        liDiagnosed issues using SFDC Lightning, DTC, SPMD, Qi, CID, OSM, and internal knowledge bases; logged and prioritized cases in SFDC through resolutionli
+        liEscalated unresolved cases after consulting CTE; managed team escalations, AUXbreak schedules, and case allocationli
+      ul
+    div
+
+    div class=card
+      h3Senior Technicianh3
+      p class=metaDell Technologies · Gurugram, India · Jul 2021 – Mar 2024p
+      ul
+        liHandled inboundoutbound support calls and emails, strengthening client relationships and satisfactionli
+        liCollaborated cross-functionally to support the sales process and deliver real-time solutions using Dell internal toolsli
+        liTook escalation calls and supported team AUXbreak managementli
+      ul
+    div
+
+    div class=card
+      h3Technical Support Salesh3
+      p class=metaXcelserv Solutions Pvt Ltd · Gurugram, India · Apr 2013 – Jul 2021p
+      ul
+        liDelivered technical support and QuickBooks assistance, improving customer satisfaction and conversion ratesli
+        liResolved Windows, serversystem, multi-user hosting, and networking issues, enhancing service efficiencyli
+        liBuilt strong client relationships through tailored IT solutions and proactive serviceli
+      ul
+    div
+  section
+
+  section id=skills
+    h2Technical Skillsh2
+    div class=grid
+      div class=card
+        h3Analytics &amp; BIh3
+        div class=tags
+          span class=tagPower BIspanspan class=tagSQLspanspan class=tagMySQLspanspan class=tagTableauspanspan class=tagPower Queryspanspan class=tagPythonspanspan class=tagMachine Learningspanspan class=tagData Analysisspanspan class=tagKPI Trackingspan
+        div
+      div
+      div class=card
+        h3Automation &amp; Toolsh3
+        div class=tags
+          span class=tagPower Automatespanspan class=tagMS Excelspanspan class=tagMS Office 365spanspan class=tagSFDC Lightningspanspan class=tagDTCspanspan class=tagSPMDspanspan class=tagQispanspan class=tagCIDspanspan class=tagOSMspan
+        div
+      div
+      div class=card
+        h3Core Strengthsh3
+        div class=tags
+          span class=tagData Quality &amp; Validationspanspan class=tagProcess Improvementspanspan class=tagStakeholder Reportingspanspan class=tagTroubleshootingspanspan class=tagCollaborationspanspan class=tagAdaptabilityspanspan class=tagProblem Solvingspan
+        div
+      div
+    div
+  section
+
+  section id=certifications
+    h2Achievements &amp; Certificationsh2
+    div class=card
+      ul
+        listrongMicrosoft Certified Power BI Data Analyst (PL-300)strongli
+        liParticipated in live session with Dell SVP Bob Feiner on customer support best practices and call handling strategiesli
+        liCompleted CTE (Centralized Technical Expert) Academy advanced troubleshooting, case handling, and escalation protocolsli
+        liCompleted Dell internal Software Development Program software development fundamentals and application lifecycleli
+        li6-Month Industrial Training in Networking (TCIL-IT); 4-Month Training in HTML and Visual Basic (DOEACC)li
+      ul
+    div
+  section
+
+  section id=education
+    h2Educationh2
+    div class=grid
+      div class=cardh3Post Graduation Program in Data Science &amp; Business Analyticsh3p class=metaUniversity of Texas at Austin (Great Learning) · 2025pdiv
+      div class=cardh3MBA in Information Technologyh3p class=metaSikkim Manipal University · 2014pdiv
+      div class=cardh3B.Tech in Electronics &amp; Communicationh3p class=metaSri Sai College of Engineering, PTU · 2011pdiv
+    div
+  section
+
+  section id=contact
+    h2Contacth2
+    div class=card
+      p📧 a href=mailtoDeepak.bhumra@dell.comDeepak.bhumra@dell.comap
+      p📞 a href=tel+918800010677+91 8800010677ap
+      p🔗 a href=httpslinkedin.cominer-deepak-bhumra target=_blank rel=noopenerlinkedin.cominer-deepak-bhumraap
+      p🌐 Languages English, Hindi, Punjabip
+    div
+  section
+
+main
+
+footer© span id=yspan Deepak Bhumra · Business Analystfooter
+scriptdocument.getElementById('y').textContent=new Date().getFullYear();script
+body
+html
